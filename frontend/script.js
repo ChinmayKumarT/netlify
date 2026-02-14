@@ -55,7 +55,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         try {
 
-            const response = await fetch("https://render-onqk.onrender.com", {
+            const response = await fetch("https://render-onqk.onrender.com/predict", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json"
